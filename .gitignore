@@ -1,0 +1,17 @@
+# Environment files
+backend/.env
+
+# Virtual environments
+.venv/
+backend/venv/
+
+# Uploaded images
+backend/uploads/
+backend/edited/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
