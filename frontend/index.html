@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PromptForge - AI Image Editor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            ⚡ PromptForge
+        </div>
+
+        <div class="tagline">
+            AI-Powered Image Editing
+        </div>
+
+    </header>
+
+
+    <!-- Main Content -->
+
+    <main class="container">
+
+        <!-- Hero -->
+
+        <section class="hero">
+
+            <div class="badge">
+                ✨ AI IMAGE EDITOR
+            </div>
+
+            <h1>
+                Transform Images<br>
+                <span>With Your Words.</span>
+            </h1>
+
+            <p>
+                Upload an image, describe what you want to change,
+                and let PromptForge handle the rest.
+            </p>
+
+        </section>
+
+
+        <!-- Editor -->
+
+        <section class="editor">
+
+            <!-- Upload -->
+
+            <div class="upload-section">
+
+                <h2>
+                    <span class="step-number">1</span>
+                    Upload your image
+                </h2>
+
+                <label
+                    for="imageInput"
+                    class="upload-box"
+                    id="uploadBox"
+                >
+
+                    <div class="upload-icon">
+                        📷
+                    </div>
+
+                    <div class="upload-content">
+
+                        <strong>
+                            Choose an image
+                        </strong>
+
+                        <p>
+                            JPG, PNG or WebP
+                        </p>
+
+                    </div>
+
+                </label>
+
+                <input
+                    type="file"
+                    id="imageInput"
+                    accept="image/png,image/jpeg,image/webp"
+                    hidden
+                >
+
+                <div id="imageInfo"></div>
+
+                <div id="imagePreview"></div>
+
+            </div>
+
+
+            <!-- Prompt -->
+
+            <div class="prompt-section">
+
+                <h2>
+                    <span class="step-number">2</span>
+                    Describe your edit
+                </h2>
+
+                <div class="prompt-wrapper">
+
+                    <textarea
+                        id="promptInput"
+                        maxlength="500"
+                        placeholder="Example: Change the shirt color to black while keeping everything else unchanged."
+                    ></textarea>
+
+                    <div class="prompt-footer">
+
+                        <span>
+                            Describe exactly what you want to change.
+                        </span>
+
+                        <span id="characterCount">
+                            0 / 500
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Example prompts -->
+
+                <div class="example-prompts">
+
+                    <p>
+                        Try an example:
+                    </p>
+
+                    <button
+                        class="example-btn"
+                        data-prompt="Change the shirt color to black."
+                    >
+                        Black shirt
+                    </button>
+
+                    <button
+                        class="example-btn"
+                        data-prompt="Remove the background and replace it with a clean studio background."
+                    >
+                        Studio background
+                    </button>
+
+                    <button
+                        class="example-btn"
+                        data-prompt="Make the image brighter and improve the lighting."
+                    >
+                        Improve lighting
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Buttons -->
+
+            <div class="button-row">
+
+                <button
+                    id="generateButton"
+                    type="button"
+                >
+                    ✨ Generate Edited Image
+                </button>
+
+                <button
+                    id="clearButton"
+                    type="button"
+                >
+                    Clear
+                </button>
+
+            </div>
+
+
+            <!-- Status -->
+
+            <div id="status"></div>
+
+
+            <!-- Result -->
+
+            <div id="result">
+
+                <h2>
+                    Your Result
+                </h2>
+
+                <img
+                    id="resultImage"
+                    alt="Generated result"
+                >
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            PromptForge • AI Image Editing
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
